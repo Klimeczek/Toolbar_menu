@@ -11,8 +11,6 @@
     <string name="nothing_to_share">Najpierw wpisz imię</string>
     <string name="title_about">O aplikacji</string>
     <string name="about_text">O Aplikacji\nDobrze mi idzie :)</string>
-    <string name="nav_form">Formularz</string>
-    <string name="nav_settings">Ustawienia</string>
-    <string name="setting_notifications">Powiadomienia</string>
-    <string name="setting_dark">Tryb ciemny</string>
+    <string name="title_details">Dane: %1$s</string>
+    <string name="details_text">Wpisane imię i nazwisko: %1$s</string>
 </resources>
