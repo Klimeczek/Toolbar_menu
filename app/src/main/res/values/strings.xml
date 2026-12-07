@@ -14,4 +14,7 @@
     <string name="hint_product">pizza</string>
     <string name="enter_product">Najpierw wpisz produkt</string>
     <string name="share_text">Zamawiam: %1$s</string>
+    <string name="btn_order">Zamów</string>
+    <string name="title_order">Zamówienie: %1$s</string>
+    <string name="summary_text">Przyjęto zamówienie na: %1$s</string>
 </resources>
