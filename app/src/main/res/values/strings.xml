@@ -3,14 +3,15 @@
     <string name="action_share">Udostępnij</string>
     <string name="action_clear">Wyczyść</string>
     <string name="action_about">O aplikacji</string>
-    <string name="label_name">Imię i nazwisko</string>
-    <string name="hint_name">Jan Kowalski</string>
     <string name="cleared">Wyczyszczono</string>
     <string name="share_via">Udostępnij przez</string>
     <string name="error_no_app">Brak aplikacji do obsługi tej czynności</string>
-    <string name="nothing_to_share">Najpierw wpisz imię</string>
     <string name="title_about">O aplikacji</string>
     <string name="about_text">O Aplikacji\nDobrze mi idzie :)</string>
     <string name="title_details">Dane: %1$s</string>
     <string name="details_text">Wpisane imię i nazwisko: %1$s</string>
+    <string name="label_product">Co zamawiasz?</string>
+    <string name="hint_product">pizza</string>
+    <string name="enter_product">Najpierw wpisz produkt</string>
+    <string name="share_text">Zamawiam: %1$s</string>
 </resources>

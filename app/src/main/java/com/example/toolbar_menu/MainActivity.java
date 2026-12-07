@@ -17,7 +17,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
-    private EditText etName;
+    private EditText etProduct;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -34,7 +34,7 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        etName = findViewById(R.id.etName);
+        etProduct = findViewById(R.id.etProduct);
     }
 
     @Override
@@ -62,20 +62,20 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void clearForm() {
-        etName.setText("");
+        etProduct.setText("");
         Toast.makeText(this, R.string.cleared, Toast.LENGTH_SHORT).show();
     }
 
     private void share() {
-        String text = etName.getText().toString().trim();
+        String text = etProduct.getText().toString().trim();
         if (text.isEmpty()) {
-            Toast.makeText(this, R.string.nothing_to_share, Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, R.string.enter_product, Toast.LENGTH_SHORT).show();
             return;
         }
 
         Intent intent = new Intent(Intent.ACTION_SEND);
         intent.setType("text/plain");
-        intent.putExtra(Intent.EXTRA_TEXT, text);
+        intent.putExtra(Intent.EXTRA_TEXT, getString(R.string.share_text, text));
 
         try {
             startActivity(Intent.createChooser(intent, getString(R.string.share_via)));
