@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
+import android.view.View;
 import android.widget.EditText;
 import android.widget.Toast;
 
@@ -15,8 +16,11 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.google.android.material.bottomnavigation.BottomNavigationView;
+
 public class MainActivity extends AppCompatActivity {
 
+    private View sectionForm, sectionSettings;
     private EditText etName;
 
     @Override
@@ -33,7 +37,10 @@ public class MainActivity extends AppCompatActivity {
         });
 
         etName = findViewById(R.id.etName);
+        sectionForm = findViewById(R.id.sectionForm);
+        sectionSettings = findViewById(R.id.sectionSettings);
 
+        setUpBottomNavigation();
     }
 
     @Override
@@ -81,6 +88,26 @@ public class MainActivity extends AppCompatActivity {
         } catch (ActivityNotFoundException e) {
             Toast.makeText(this, R.string.error_no_app, Toast.LENGTH_SHORT).show();
         }
+    }
+
+    private void setUpBottomNavigation() {
+        BottomNavigationView bottomNav = findViewById(R.id.bottomNav);
+        bottomNav.setOnItemSelectedListener(item -> {
+            int id = item.getItemId();
+            if (id == R.id.nav_form) {
+                showSection(true);
+                return true;
+            } else if (id == R.id.nav_settings) {
+                showSection(false);
+                return true;
+            }
+            return false;
+        });
+    }
+
+    private void showSection(boolean form) {
+        sectionForm.setVisibility(form ? View.VISIBLE : View.GONE);
+        sectionSettings.setVisibility(form ? View.GONE : View.VISIBLE);
     }
 
 }

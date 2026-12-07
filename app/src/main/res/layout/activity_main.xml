@@ -24,4 +24,29 @@
         android:inputType="textPersonName"
         android:maxLines="1" />
 
+    <LinearLayout
+        android:id="@+id/sectionForm"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sectionSettings"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:visibility="gone">
+    </LinearLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/menu_bottom" />
+
 </LinearLayout>
