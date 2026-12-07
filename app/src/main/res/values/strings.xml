@@ -9,4 +9,6 @@
     <string name="share_via">Udostępnij przez</string>
     <string name="error_no_app">Brak aplikacji do obsługi tej czynności</string>
     <string name="nothing_to_share">Najpierw wpisz imię</string>
+    <string name="title_about">O aplikacji</string>
+    <string name="about_text">O Aplikacji\nDobrze mi idzie :)</string>
 </resources>
